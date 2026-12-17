@@ -37,7 +37,7 @@ else
 endif
 
 if get_option('enable-pedantic-error')
-	desired_common_compile_flags += '-pedantic-error'
+	desired_common_compile_flags += '-pedantic-errors'
 endif
 
 compile_settings_list = [
